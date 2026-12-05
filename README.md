@@ -27,4 +27,16 @@ CIMS(Chemical Inventory Management System)의 소프트웨어 아키텍처 설�
 
 사용자가 확인한 업무 사실·선택, 아키텍트 제안, 미확정 사항을 구분한다. 기술 버전·요금은 실제 도입 때 공식 자료로 재확인한다. 예시 수량은 가상이며 실제 사업장·고객·직원·작업번호·비밀정보는 포함하지 않는다.
 
-재사용 스킬 생성은 이번 문서화 범위에 포함하지 않는다. 본 저장소는 실제 CIMS 설계와 개발 인계에 집중한다.
+## 재사용 아키텍트 스킬
+
+- [software-architect SKILL.md](skills/software-architect/SKILL.md)
+- [산출물 템플릿](skills/software-architect/references/templates.md)
+- [검토 체크리스트](skills/software-architect/references/checklist.md)
+
+스킬을 지원하는 도구의 스킬 디렉터리에 software-architect 폴더 전체를 복사한다. 자동 인식 경로는 도구마다 다르다. 일반 채팅에서는 SKILL.md와 필요한 프로젝트 자료를 제공한다.
+
+예시 요청: “software-architect 스킬을 사용해 이 기획서의 실제 앱 아키텍처를 설계해 줘. 운영 조건과 위험한 처리 흐름을 먼저 검토하고, 데이터·API·권한·복구·개발 인계까지 연결해 줘.”
+
+스킬은 프로젝트에 맞춰 구조를 선택하며 CIMS의 기술 스택이나 업무 규칙을 강제하지 않는다. 스킬 복사만으로 로컬 설치나 GitHub 쓰기·결제·배포 권한이 부여되지는 않는다.
+
+검증: 필수 frontmatter·이름·상대 링크·코드펜스 기본 검사 통과. 번들 quick_validate.py는 PyYAML 미설치로 실행 실패했다. 실제 다른 프로젝트에서의 행동 검증은 미실시다.
